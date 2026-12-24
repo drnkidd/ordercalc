@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build tests",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["build", "tests/Tests.csproj"],
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}

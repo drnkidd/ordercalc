@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Сценарий",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/tests/bin/Debug/net10.0/Tests.dll",
+      "args": ["--scenario"],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "build tests"
+    }
+  ]
+}
